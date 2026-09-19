@@ -1,0 +1,6 @@
+interface:
+  display_name: "播客图解"
+  short_description: "把音频与视频播客变成信息密集的插图式阅读页，附原文依据"
+  default_prompt: "使用 $podcast-visualizer，把这集播客制作成插图与正文融合的交互阅读页，保留机制、例子、限定和原文依据。"
+policy:
+  allow_implicit_invocation: true

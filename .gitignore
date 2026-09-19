@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+dist/
+output/
+.env*
+cookies*
+*.log
+demo-output/
+*.mp3
+*.m4a
+*.wav
+*.bin

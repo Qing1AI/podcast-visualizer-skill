@@ -12,11 +12,11 @@ Turn an audio podcast, video interview, or transcript into an illustrated readin
 [![Agent Skill](https://img.shields.io/badge/Agent-Skill-546C7A.svg)](SKILL.md)
 [![Tested in Codex](https://img.shields.io/badge/Tested_in-Codex-263238.svg)](VALIDATION.md)
 
-**[Explore the live example →](https://carpediem67.github.io/podcast-visualizer-skill/cases/bannatie-054/) · [Download Skill](https://github.com/carpediem67/podcast-visualizer-skill/releases/latest)**
+**[Explore the live example →](https://qing1ai.github.io/podcast-visualizer-skill/cases/bannatie-054/) · [Download Skill](https://github.com/carpediem67/podcast-visualizer-skill/releases/latest)**
 
 </div>
 
-[![Apple history: an illustrated listening journal](docs/cases/bannatie-054/cards/00-cover.png)](https://carpediem67.github.io/podcast-visualizer-skill/cases/bannatie-054/)
+[![Apple history: an illustrated listening journal](docs/cases/bannatie-054/cards/00-cover.png)](https://qing1ai.github.io/podcast-visualizer-skill/cases/bannatie-054/)
 
 **139 minutes → 7 chapters · 8 illustrations · 12 listening entry points.** Original episode identity, substantive writing, and artwork that explains the story.
 
@@ -64,7 +64,7 @@ Import the complete Skill ZIP through the Skill installation flow available in y
 **Show:** 半拿铁 | 商业沉浮录 · **Hosts:** 刘飞、潇磊  
 **Published:** June 7, 2023 · **Length:** 139 min 14 sec
 
-[Listen to the original on Xiaoyuzhou](https://www.xiaoyuzhoufm.com/episode/64804a7d6752b5f9de296733) · [Read the illustrated case](https://carpediem67.github.io/podcast-visualizer-skill/cases/bannatie-054/)
+[Listen to the original on Xiaoyuzhou](https://www.xiaoyuzhoufm.com/episode/64804a7d6752b5f9de296733) · [Read the illustrated case](https://qing1ai.github.io/podcast-visualizer-skill/cases/bannatie-054/)
 
 This case follows the conversation from *Whole Earth Catalog*, Altair and the Homebrew Computer Club, through Apple's early products, to the organizational tensions that followed growth. The result contains **a dedicated storybook cover, 7 illustrated chapters, 21 substantive paragraphs, and 12 listening entry points**, with an opening overview and a closing synthesis.
 

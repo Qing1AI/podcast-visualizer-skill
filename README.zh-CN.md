@@ -12,11 +12,11 @@
 [![Agent Skill](https://img.shields.io/badge/Agent-Skill-546C7A.svg)](SKILL.md)
 [![Tested in Codex](https://img.shields.io/badge/Tested_in-Codex-263238.svg)](VALIDATION.md)
 
-**[阅读完整案例 →](https://carpediem67.github.io/podcast-visualizer-skill/cases/bannatie-054/) · [下载 Skill](https://github.com/carpediem67/podcast-visualizer-skill/releases/latest)**
+**[阅读完整案例 →](https://qing1ai.github.io/podcast-visualizer-skill/cases/bannatie-054/) · [下载 Skill](https://github.com/carpediem67/podcast-visualizer-skill/releases/latest)**
 
 </div>
 
-[![半拿铁苹果简史：科技绘本头图](docs/cases/bannatie-054/cards/00-cover.png)](https://carpediem67.github.io/podcast-visualizer-skill/cases/bannatie-054/)
+[![半拿铁苹果简史：科技绘本头图](docs/cases/bannatie-054/cards/00-cover.png)](https://qing1ai.github.io/podcast-visualizer-skill/cases/bannatie-054/)
 
 **139 分钟对话 → 7 章图文 · 8 幅插画 · 12 个回听入口。** 保留原标题与主播署名，让插画和正文一起讲清内容。
 
@@ -64,7 +64,7 @@ git clone https://github.com/carpediem67/podcast-visualizer-skill.git ~/.agents/
 **节目：** 半拿铁 | 商业沉浮录 · **主播：** 刘飞、潇磊  
 **发布：** 2023 年 6 月 7 日 · **时长：** 139 分 14 秒
 
-[前往小宇宙收听原节目](https://www.xiaoyuzhoufm.com/episode/64804a7d6752b5f9de296733) · [打开图文案例](https://carpediem67.github.io/podcast-visualizer-skill/cases/bannatie-054/)
+[前往小宇宙收听原节目](https://www.xiaoyuzhoufm.com/episode/64804a7d6752b5f9de296733) · [打开图文案例](https://qing1ai.github.io/podcast-visualizer-skill/cases/bannatie-054/)
 
 从《全球概览》、Altair 与家酿计算机俱乐部，到苹果早期产品与成长后的组织冲突，本案例以 **独立科技绘本头图、7 章插图、21 段正文、12 个收听入口** 串起主要论述，前有总览，后有总结。
 
